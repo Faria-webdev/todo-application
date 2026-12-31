@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    margin-bottom: 20px;
+    color: #2563eb;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: end;
+}
+
+form div {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+form label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+form select {
+    appearance: none;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    padding: 10px 35px 10px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23333' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 14px;
+}
+
+
+form button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+form button:hover {
+    background-color: #1d4ed8;
+}
+
+.task-filters {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.task-filters button {
+    padding: 8px 18px;
+    border: 1px solid #2563eb;
+    border-radius: 5px;
+    background-color: white;
+    color: #2563eb;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.task-filters button:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+.task-list {
+    margin-top: 25px;
+}
+
+.task-list h2 {
+    margin-bottom: 15px;
+}
+
+.task-list ul {
+    list-style: none;
+}
+
+.task-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.task-list li input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.task-list li span {
+    flex: 1;
+}
+
+.priority {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.priority.low {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.priority.medium {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.priority.high {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.task-list li.completed span {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.task-list li button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.task-list li button:first-of-type {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.task-list li button:last-of-type {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 10px;
+        margin: 15px auto;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    form div {
+        width: 100%;
+    }
+
+    .task-list li {
+        flex-wrap: wrap;
+    }
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #555;
+}
