@@ -219,6 +219,14 @@ form button:hover {
         align-items: stretch;
     }
 
+    .task-filters {
+        flex-wrap: wrap;
+    }
+
+    .task-filters button {
+        flex: 1;
+    }
+
     form div {
         width: 100%;
     }
